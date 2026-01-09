@@ -1,0 +1,16 @@
+fastapi==0.109.0
+uvicorn==0.27.0
+pydantic==2.5.3
+python-dotenv==1.0.0
+httpx==0.26.0
+anthropic==0.18.1
+openai==1.12.0
+google-generativeai==0.3.2
+cohere==4.47
+langchain==0.1.6
+langchain-openai==0.0.5
+langchain-anthropic==0.1.1
+langchain-google-genai==0.0.6
+python-multipart==0.0.6
+pandas==2.2.0
+numpy==1.26.3
