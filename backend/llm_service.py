@@ -14,10 +14,16 @@ load_dotenv()
 
 class LLMService:
     def __init__(self):
-        self.openai_client = openai.OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
-        self.anthropic_client = anthropic.Anthropic(api_key=os.getenv("ANTHROPIC_API_KEY"))
-        genai.configure(api_key=os.getenv("GOOGLE_API_KEY"))
-        self.cohere_client = cohere.Client(os.getenv("COHERE_API_KEY"))
+        openai_key = os.getenv("OPENAI_API_KEY")
+        anthropic_key = os.getenv("ANTHROPIC_API_KEY")
+        google_key = os.getenv("GOOGLE_API_KEY")
+        cohere_key = os.getenv("COHERE_API_KEY")
+
+        self.openai_client = openai.OpenAI(api_key=openai_key) if openai_key else None
+        self.anthropic_client = anthropic.Anthropic(api_key=anthropic_key) if anthropic_key else None
+        if google_key:
+            genai.configure(api_key=google_key)
+        self.cohere_client = cohere.Client(cohere_key) if cohere_key else None
 
     # ──────────────────────────────────────────
     # Generic helper used by ValidationService

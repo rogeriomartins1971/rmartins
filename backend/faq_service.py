@@ -30,8 +30,10 @@ class FAQService:
     def __init__(self):
         self._storage: Dict[str, FAQEntry] = {}
         self._load_from_disk()
-        self.anthropic_client = anthropic.Anthropic(api_key=os.getenv("ANTHROPIC_API_KEY"))
-        self.openai_client = openai.OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
+        anthropic_key = os.getenv("ANTHROPIC_API_KEY")
+        openai_key = os.getenv("OPENAI_API_KEY")
+        self.anthropic_client = anthropic.Anthropic(api_key=anthropic_key) if anthropic_key else None
+        self.openai_client = openai.OpenAI(api_key=openai_key) if openai_key else None
 
     # ──────────────────────────────────────────
     # Persistence helpers

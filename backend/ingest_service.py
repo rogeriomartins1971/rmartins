@@ -18,7 +18,8 @@ load_dotenv()
 
 class IngestService:
     def __init__(self):
-        self.openai_client = openai.OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
+        openai_key = os.getenv("OPENAI_API_KEY")
+        self.openai_client = openai.OpenAI(api_key=openai_key) if openai_key else None
 
     # ──────────────────────────────────────────
     # Public methods

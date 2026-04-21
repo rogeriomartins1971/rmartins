@@ -28,21 +28,21 @@ export default function GeoAeoTool({ apiUrl }) {
       ]);
       setFaqs(faqsRes.data);
       setStats(statsRes.data);
-      // Keep selected FAQ in sync
-      if (selectedFaq) {
-        const updated = faqsRes.data.find((f) => f.id === selectedFaq.id);
-        if (updated) setSelectedFaq(updated);
-      }
+      setSelectedFaq((prev) => {
+        if (!prev) return prev;
+        const updated = faqsRes.data.find((f) => f.id === prev.id);
+        return updated || prev;
+      });
     } catch (err) {
       console.error('Erro ao buscar FAQs:', err);
     } finally {
       setLoadingFaqs(false);
     }
-  }, [apiUrl, selectedFaq?.id]);
+  }, [apiUrl]);
 
   useEffect(() => {
     fetchFaqs();
-  }, [apiUrl]);
+  }, [fetchFaqs]);
 
   const handleSelectFaq = (faq) => {
     setSelectedFaq(faq);
