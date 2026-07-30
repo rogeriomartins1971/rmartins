@@ -1,0 +1,804 @@
+{
+  "S1": [
+    {
+      "file": "ElevenLabs_2026-07-29T12_52_23__s100_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T12_52_23__s100_v3",
+      "start": 4.35,
+      "end": 10.711,
+      "dur": 6.36,
+      "f0": 123.4,
+      "range_st": 13.58,
+      "int": 69.4
+    }
+  ],
+  "S2": [
+    {
+      "file": "ElevenLabs_2026-07-29T12_52_23__s100_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T12_52_23__s100_v3",
+      "start": 11.539,
+      "end": 14.526,
+      "dur": 2.99,
+      "f0": 129.6,
+      "range_st": 13.56,
+      "int": 71.6
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_34_02__s0_v3-2.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_34_02__s0_v3-2",
+      "start": 4.377,
+      "end": 7.112,
+      "dur": 2.74,
+      "f0": 126.7,
+      "range_st": 12.72,
+      "int": 73.1
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_34_02__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_34_02__s0_v3",
+      "start": 4.692,
+      "end": 7.771,
+      "dur": 3.08,
+      "f0": 109.9,
+      "range_st": 12.37,
+      "int": 71.5
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_34_47__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_34_47__s0_v3",
+      "start": 4.776,
+      "end": 7.54,
+      "dur": 2.76,
+      "f0": 133.0,
+      "range_st": 11.84,
+      "int": 73.7
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_34_48__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_34_48__s0_v3",
+      "start": 4.91,
+      "end": 8.234,
+      "dur": 3.32,
+      "f0": 121.6,
+      "range_st": 14.04,
+      "int": 72.7
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_35_30__s0_v3-2.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_35_30__s0_v3-2",
+      "start": 4.405,
+      "end": 7.484,
+      "dur": 3.08,
+      "f0": 124.9,
+      "range_st": 14.57,
+      "int": 73.0
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_35_30__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_35_30__s0_v3",
+      "start": 4.405,
+      "end": 7.47,
+      "dur": 3.06,
+      "f0": 125.6,
+      "range_st": 14.5,
+      "int": 72.6
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_35_31__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_35_31__s0_v3",
+      "start": 4.751,
+      "end": 7.748,
+      "dur": 3.0,
+      "f0": 140.1,
+      "range_st": 13.96,
+      "int": 73.3
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_36_15__s0_v3-2.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_36_15__s0_v3-2",
+      "start": 4.748,
+      "end": 7.505,
+      "dur": 2.76,
+      "f0": 142.5,
+      "range_st": 11.05,
+      "int": 74.4
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_36_15__s0_v3-3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_36_15__s0_v3-3",
+      "start": 4.748,
+      "end": 7.505,
+      "dur": 2.76,
+      "f0": 142.5,
+      "range_st": 11.05,
+      "int": 74.4
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_36_15__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_36_15__s0_v3",
+      "start": 4.528,
+      "end": 7.476,
+      "dur": 2.95,
+      "f0": 114.3,
+      "range_st": 13.55,
+      "int": 72.4
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_36_52_Juliano Magalhães - Clear and Deep_pvc_sp92_s30_sb75_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_36_52_Juliano Magalhães - Clear and Deep_pvc_sp92_s30_sb75_v3",
+      "start": 4.471,
+      "end": 7.256,
+      "dur": 2.79,
+      "f0": 115.0,
+      "range_st": 14.36,
+      "int": 72.9
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_37_00__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_37_00__s0_v3",
+      "start": 4.471,
+      "end": 7.256,
+      "dur": 2.79,
+      "f0": 115.0,
+      "range_st": 14.36,
+      "int": 72.9
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_37_02__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_37_02__s0_v3",
+      "start": 4.459,
+      "end": 7.259,
+      "dur": 2.8,
+      "f0": 131.8,
+      "range_st": 12.23,
+      "int": 72.9
+    }
+  ],
+  "S3": [
+    {
+      "file": "ElevenLabs_2026-07-29T12_52_23__s100_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T12_52_23__s100_v3",
+      "start": 15.194,
+      "end": 22.192,
+      "dur": 7.0,
+      "f0": 108.2,
+      "range_st": 14.77,
+      "int": 72.8
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_34_02__s0_v3-2.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_34_02__s0_v3-2",
+      "start": 7.725,
+      "end": 14.446,
+      "dur": 6.72,
+      "f0": 111.1,
+      "range_st": 12.47,
+      "int": 73.9
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_34_02__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_34_02__s0_v3",
+      "start": 8.549,
+      "end": 15.386,
+      "dur": 6.84,
+      "f0": 118.1,
+      "range_st": 11.75,
+      "int": 73.3
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_34_47__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_34_47__s0_v3",
+      "start": 8.024,
+      "end": 14.838,
+      "dur": 6.81,
+      "f0": 116.1,
+      "range_st": 11.65,
+      "int": 73.5
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_34_48__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_34_48__s0_v3",
+      "start": 8.821,
+      "end": 16.039,
+      "dur": 7.22,
+      "f0": 111.0,
+      "range_st": 12.95,
+      "int": 73.4
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_35_30__s0_v3-2.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_35_30__s0_v3-2",
+      "start": 7.946,
+      "end": 15.083,
+      "dur": 7.14,
+      "f0": 116.6,
+      "range_st": 14.06,
+      "int": 73.0
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_35_30__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_35_30__s0_v3",
+      "start": 7.946,
+      "end": 15.083,
+      "dur": 7.14,
+      "f0": 116.6,
+      "range_st": 14.14,
+      "int": 72.5
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_35_31__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_35_31__s0_v3",
+      "start": 8.403,
+      "end": 15.647,
+      "dur": 7.24,
+      "f0": 119.2,
+      "range_st": 13.12,
+      "int": 73.8
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_36_15__s0_v3-2.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_36_15__s0_v3-2",
+      "start": 8.154,
+      "end": 14.916,
+      "dur": 6.76,
+      "f0": 101.8,
+      "range_st": 14.42,
+      "int": 73.1
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_36_15__s0_v3-3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_36_15__s0_v3-3",
+      "start": 8.154,
+      "end": 14.916,
+      "dur": 6.76,
+      "f0": 101.8,
+      "range_st": 14.42,
+      "int": 73.1
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_36_15__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_36_15__s0_v3",
+      "start": 8.07,
+      "end": 14.916,
+      "dur": 6.85,
+      "f0": 112.7,
+      "range_st": 15.42,
+      "int": 72.5
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_36_52_Juliano Magalhães - Clear and Deep_pvc_sp92_s30_sb75_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_36_52_Juliano Magalhães - Clear and Deep_pvc_sp92_s30_sb75_v3",
+      "start": 8.046,
+      "end": 14.602,
+      "dur": 6.56,
+      "f0": 104.8,
+      "range_st": 14.35,
+      "int": 72.9
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_37_00__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_37_00__s0_v3",
+      "start": 8.046,
+      "end": 14.602,
+      "dur": 6.56,
+      "f0": 104.8,
+      "range_st": 14.35,
+      "int": 72.9
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_37_02__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_37_02__s0_v3",
+      "start": 7.998,
+      "end": 14.759,
+      "dur": 6.76,
+      "f0": 103.9,
+      "range_st": 13.22,
+      "int": 72.9
+    }
+  ],
+  "S4": [
+    {
+      "file": "ElevenLabs_2026-07-29T12_52_23__s100_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T12_52_23__s100_v3",
+      "start": 22.661,
+      "end": 25.414,
+      "dur": 2.75,
+      "f0": 126.8,
+      "range_st": 13.16,
+      "int": 73.0
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_38_02_Juliano Magalhães - Clear and Deep_pvc_sp92_s30_sb75_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_38_02_Juliano Magalhães - Clear and Deep_pvc_sp92_s30_sb75_v3",
+      "start": 4.517,
+      "end": 7.615,
+      "dur": 3.1,
+      "f0": 127.5,
+      "range_st": 14.9,
+      "int": 72.8
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_38_12__s0_v3-2.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_38_12__s0_v3-2",
+      "start": 4.517,
+      "end": 7.615,
+      "dur": 3.1,
+      "f0": 127.5,
+      "range_st": 14.9,
+      "int": 72.8
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_38_12__s0_v3-3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_38_12__s0_v3-3",
+      "start": 4.996,
+      "end": 7.991,
+      "dur": 2.99,
+      "f0": 131.5,
+      "range_st": 12.88,
+      "int": 73.8
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_38_12__s0_v3-4.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_38_12__s0_v3-4",
+      "start": 4.996,
+      "end": 7.991,
+      "dur": 2.99,
+      "f0": 131.5,
+      "range_st": 12.88,
+      "int": 73.8
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_38_12__s0_v3-5.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_38_12__s0_v3-5",
+      "start": 4.517,
+      "end": 7.615,
+      "dur": 3.1,
+      "f0": 127.5,
+      "range_st": 14.9,
+      "int": 72.8
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_38_12__s0_v3-6.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_38_12__s0_v3-6",
+      "start": 4.996,
+      "end": 7.991,
+      "dur": 2.99,
+      "f0": 131.5,
+      "range_st": 12.88,
+      "int": 73.8
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_38_12__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_38_12__s0_v3",
+      "start": 4.996,
+      "end": 7.991,
+      "dur": 2.99,
+      "f0": 131.5,
+      "range_st": 12.88,
+      "int": 73.8
+    }
+  ],
+  "S5": [
+    {
+      "file": "ElevenLabs_2026-07-29T12_52_23__s100_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T12_52_23__s100_v3",
+      "start": 25.805,
+      "end": 35.869,
+      "dur": 10.06,
+      "f0": 111.1,
+      "range_st": 11.67,
+      "int": 71.1
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_38_02_Juliano Magalhães - Clear and Deep_pvc_sp92_s30_sb75_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_38_02_Juliano Magalhães - Clear and Deep_pvc_sp92_s30_sb75_v3",
+      "start": 8.716,
+      "end": 19.069,
+      "dur": 10.35,
+      "f0": 119.8,
+      "range_st": 14.05,
+      "int": 69.4
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_38_12__s0_v3-2.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_38_12__s0_v3-2",
+      "start": 8.716,
+      "end": 19.069,
+      "dur": 10.35,
+      "f0": 119.8,
+      "range_st": 14.05,
+      "int": 69.4
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_38_12__s0_v3-3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_38_12__s0_v3-3",
+      "start": 8.989,
+      "end": 19.226,
+      "dur": 10.24,
+      "f0": 118.2,
+      "range_st": 11.35,
+      "int": 71.6
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_38_12__s0_v3-4.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_38_12__s0_v3-4",
+      "start": 8.989,
+      "end": 19.226,
+      "dur": 10.24,
+      "f0": 118.2,
+      "range_st": 11.35,
+      "int": 71.6
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_38_12__s0_v3-5.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_38_12__s0_v3-5",
+      "start": 8.716,
+      "end": 19.069,
+      "dur": 10.35,
+      "f0": 119.8,
+      "range_st": 14.05,
+      "int": 69.4
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_38_12__s0_v3-6.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_38_12__s0_v3-6",
+      "start": 8.989,
+      "end": 19.226,
+      "dur": 10.24,
+      "f0": 118.2,
+      "range_st": 11.35,
+      "int": 71.6
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_38_12__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_38_12__s0_v3",
+      "start": 8.989,
+      "end": 19.226,
+      "dur": 10.24,
+      "f0": 118.2,
+      "range_st": 11.35,
+      "int": 71.6
+    },
+    {
+      "file": "ElevenLabs_2026-07-30T21_30_41_Juliano Magalhães - Clear and Deep_pvc_sp92_s100_sb100_se0_b_m2.mp3",
+      "stem": "ElevenLabs_2026-07-30T21_30_41_Juliano Magalhães - Clear and Deep_pvc_sp92_s100_sb100_se0_b_m2",
+      "start": 22.211,
+      "end": 32.738,
+      "dur": 10.53,
+      "f0": 110.8,
+      "range_st": 12.07,
+      "int": 66.1
+    }
+  ],
+  "S6": [
+    {
+      "file": "ElevenLabs_2026-07-29T12_52_23__s100_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T12_52_23__s100_v3",
+      "start": 36.429,
+      "end": 39.737,
+      "dur": 3.31,
+      "f0": 125.8,
+      "range_st": 14.58,
+      "int": 72.5
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_40_04__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_40_04__s0_v3",
+      "start": 4.752,
+      "end": 8.079,
+      "dur": 3.33,
+      "f0": 122.4,
+      "range_st": 11.69,
+      "int": 72.9
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_40_10__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_40_10__s0_v3",
+      "start": 4.344,
+      "end": 7.586,
+      "dur": 3.24,
+      "f0": 127.1,
+      "range_st": 12.02,
+      "int": 74.0
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_41_08_Juliano Magalhães - Clear and Deep_pvc_sp92_s30_sb75_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_41_08_Juliano Magalhães - Clear and Deep_pvc_sp92_s30_sb75_v3",
+      "start": 4.679,
+      "end": 8.209,
+      "dur": 3.53,
+      "f0": 104.7,
+      "range_st": 13.36,
+      "int": 73.3
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_41_19__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_41_19__s0_v3",
+      "start": 4.679,
+      "end": 8.209,
+      "dur": 3.53,
+      "f0": 104.7,
+      "range_st": 13.36,
+      "int": 73.3
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_41_22__s0_v3-2.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_41_22__s0_v3-2",
+      "start": 4.35,
+      "end": 7.84,
+      "dur": 3.49,
+      "f0": 131.8,
+      "range_st": 14.36,
+      "int": 73.4
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_41_22__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_41_22__s0_v3",
+      "start": 4.35,
+      "end": 7.839,
+      "dur": 3.49,
+      "f0": 131.8,
+      "range_st": 14.34,
+      "int": 73.0
+    },
+    {
+      "file": "ElevenLabs_2026-07-30T21_30_41_Juliano Magalhães - Clear and Deep_pvc_sp92_s100_sb100_se0_b_m2.mp3",
+      "stem": "ElevenLabs_2026-07-30T21_30_41_Juliano Magalhães - Clear and Deep_pvc_sp92_s100_sb100_se0_b_m2",
+      "start": 33.107,
+      "end": 36.369,
+      "dur": 3.26,
+      "f0": 99.9,
+      "range_st": 8.85,
+      "int": 70.4
+    }
+  ],
+  "S7": [
+    {
+      "file": "ElevenLabs_2026-07-29T12_52_23__s100_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T12_52_23__s100_v3",
+      "start": 40.199,
+      "end": 51.362,
+      "dur": 11.16,
+      "f0": 114.2,
+      "range_st": 12.31,
+      "int": 70.1
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_40_04__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_40_04__s0_v3",
+      "start": 8.694,
+      "end": 20.193,
+      "dur": 11.5,
+      "f0": 113.3,
+      "range_st": 12.8,
+      "int": 68.2
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_40_10__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_40_10__s0_v3",
+      "start": 8.048,
+      "end": 19.879,
+      "dur": 11.83,
+      "f0": 111.2,
+      "range_st": 12.64,
+      "int": 68.0
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_41_08_Juliano Magalhães - Clear and Deep_pvc_sp92_s30_sb75_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_41_08_Juliano Magalhães - Clear and Deep_pvc_sp92_s30_sb75_v3",
+      "start": 8.845,
+      "end": 21.081,
+      "dur": 12.24,
+      "f0": 105.4,
+      "range_st": 13.88,
+      "int": 65.2
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_41_19__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_41_19__s0_v3",
+      "start": 8.845,
+      "end": 21.081,
+      "dur": 12.24,
+      "f0": 105.4,
+      "range_st": 13.88,
+      "int": 65.2
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_41_22__s0_v3-2.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_41_22__s0_v3-2",
+      "start": 8.358,
+      "end": 20.349,
+      "dur": 11.99,
+      "f0": 118.7,
+      "range_st": 13.93,
+      "int": 66.2
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_41_22__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_41_22__s0_v3",
+      "start": 8.358,
+      "end": 20.376,
+      "dur": 12.02,
+      "f0": 119.5,
+      "range_st": 13.93,
+      "int": 65.8
+    },
+    {
+      "file": "ElevenLabs_2026-07-30T21_30_41_Juliano Magalhães - Clear and Deep_pvc_sp92_s100_sb100_se0_b_m2.mp3",
+      "stem": "ElevenLabs_2026-07-30T21_30_41_Juliano Magalhães - Clear and Deep_pvc_sp92_s100_sb100_se0_b_m2",
+      "start": 36.795,
+      "end": 48.279,
+      "dur": 11.48,
+      "f0": 109.2,
+      "range_st": 13.67,
+      "int": 68.1
+    }
+  ],
+  "S8": [
+    {
+      "file": "ElevenLabs_2026-07-29T12_52_23__s100_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T12_52_23__s100_v3",
+      "start": 51.874,
+      "end": 59.441,
+      "dur": 7.57,
+      "f0": 115.9,
+      "range_st": 12.65,
+      "int": 71.5
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_43_26__s0_v3-2.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_43_26__s0_v3-2",
+      "start": 4.853,
+      "end": 11.975,
+      "dur": 7.12,
+      "f0": 114.6,
+      "range_st": 12.47,
+      "int": 71.7
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_43_26__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_43_26__s0_v3",
+      "start": 4.987,
+      "end": 12.813,
+      "dur": 7.83,
+      "f0": 113.1,
+      "range_st": 13.62,
+      "int": 69.3
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_43_45_Juliano Magalhães - Clear and Deep_pvc_sp92_s30_sb75_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_43_45_Juliano Magalhães - Clear and Deep_pvc_sp92_s30_sb75_v3",
+      "start": 4.91,
+      "end": 12.728,
+      "dur": 7.82,
+      "f0": 132.3,
+      "range_st": 13.38,
+      "int": 71.1
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_43_52__s0_v3-2.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_43_52__s0_v3-2",
+      "start": 4.91,
+      "end": 12.728,
+      "dur": 7.82,
+      "f0": 132.3,
+      "range_st": 13.38,
+      "int": 71.1
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_43_52__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_43_52__s0_v3",
+      "start": 5.307,
+      "end": 13.506,
+      "dur": 8.2,
+      "f0": 105.2,
+      "range_st": 13.19,
+      "int": 69.2
+    },
+    {
+      "file": "ElevenLabs_2026-07-30T21_30_41_Juliano Magalhães - Clear and Deep_pvc_sp92_s100_sb100_se0_b_m2.mp3",
+      "stem": "ElevenLabs_2026-07-30T21_30_41_Juliano Magalhães - Clear and Deep_pvc_sp92_s100_sb100_se0_b_m2",
+      "start": 48.676,
+      "end": 56.123,
+      "dur": 7.45,
+      "f0": 114.1,
+      "range_st": 13.59,
+      "int": 71.1
+    }
+  ],
+  "S9": [
+    {
+      "file": "ElevenLabs_2026-07-29T12_52_23__s100_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T12_52_23__s100_v3",
+      "start": 60.166,
+      "end": 62.851,
+      "dur": 2.69,
+      "f0": 109.8,
+      "range_st": 12.04,
+      "int": 67.8
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_43_26__s0_v3-2.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_43_26__s0_v3-2",
+      "start": 12.983,
+      "end": 15.647,
+      "dur": 2.66,
+      "f0": 101.9,
+      "range_st": 15.93,
+      "int": 64.0
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_43_26__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_43_26__s0_v3",
+      "start": 13.906,
+      "end": 16.666,
+      "dur": 2.76,
+      "f0": 108.3,
+      "range_st": 11.87,
+      "int": 59.2
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_43_45_Juliano Magalhães - Clear and Deep_pvc_sp92_s30_sb75_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_43_45_Juliano Magalhães - Clear and Deep_pvc_sp92_s30_sb75_v3",
+      "start": 13.462,
+      "end": 16.353,
+      "dur": 2.89,
+      "f0": 104.5,
+      "range_st": 13.42,
+      "int": 64.1
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_43_52__s0_v3-2.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_43_52__s0_v3-2",
+      "start": 13.462,
+      "end": 16.353,
+      "dur": 2.89,
+      "f0": 104.5,
+      "range_st": 13.42,
+      "int": 64.1
+    },
+    {
+      "file": "ElevenLabs_2026-07-29T13_43_52__s0_v3.mp3",
+      "stem": "ElevenLabs_2026-07-29T13_43_52__s0_v3",
+      "start": 14.466,
+      "end": 17.319,
+      "dur": 2.85,
+      "f0": 117.1,
+      "range_st": 16.32,
+      "int": 61.7
+    },
+    {
+      "file": "ElevenLabs_2026-07-30T21_30_41_Juliano Magalhães - Clear and Deep_pvc_sp92_s100_sb100_se0_b_m2.mp3",
+      "stem": "ElevenLabs_2026-07-30T21_30_41_Juliano Magalhães - Clear and Deep_pvc_sp92_s100_sb100_se0_b_m2",
+      "start": 56.843,
+      "end": 59.525,
+      "dur": 2.68,
+      "f0": 101.9,
+      "range_st": 13.68,
+      "int": 64.9
+    }
+  ],
+  "S1+S2": [
+    {
+      "file": "ElevenLabs_2026-07-30T21_30_41_Juliano Magalhães - Clear and Deep_pvc_sp92_s100_sb100_se0_b_m2.mp3",
+      "stem": "ElevenLabs_2026-07-30T21_30_41_Juliano Magalhães - Clear and Deep_pvc_sp92_s100_sb100_se0_b_m2",
+      "start": 1.342,
+      "end": 10.635,
+      "dur": 9.29,
+      "f0": 107.9,
+      "range_st": 12.68,
+      "int": 65.8
+    }
+  ],
+  "S3+S4": [
+    {
+      "file": "ElevenLabs_2026-07-30T21_30_41_Juliano Magalhães - Clear and Deep_pvc_sp92_s100_sb100_se0_b_m2.mp3",
+      "stem": "ElevenLabs_2026-07-30T21_30_41_Juliano Magalhães - Clear and Deep_pvc_sp92_s100_sb100_se0_b_m2",
+      "start": 11.006,
+      "end": 21.433,
+      "dur": 10.43,
+      "f0": 110.9,
+      "range_st": 12.82,
+      "int": 68.6
+    }
+  ]
+}
