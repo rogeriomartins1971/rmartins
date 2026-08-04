@@ -1,0 +1,15 @@
+# saidas de audio e artefatos pesados -- nao versionar
+*.wav
+*.png
+*.chpt
+*.log
+msst/
+bandit/
+bandit_out/
+out_v1/
+out_v2/
+ens/
+ensR/
+final/
+entrega/
+roformer_denoise/
